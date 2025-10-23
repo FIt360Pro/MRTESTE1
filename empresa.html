@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empresa — Mr Engenharia e Soluções</title>
+<style>
+:root{--primary:#EC7C09;--whats:#25D366;--call:#EC7C09;--text:#222}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff;color:var(--text)}
+a{text-decoration:none}
+.container{width:min(1120px,92%);margin:0 auto}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.brand{font-weight:800;color:#000;letter-spacing:.2px}
+.menu{display:flex;gap:12px;flex-wrap:wrap}
+.menu a{padding:10px 12px;border-radius:10px;color:#000}
+.menu a.active{background:#fff7ef}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:999px;color:#fff;font-weight:800}
+.btn-whats{background:var(--whats);animation:pulse 2.4s infinite ease-in-out}
+.btn-call{background:var(--call);animation:pulse 2.8s infinite ease-in-out}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.06)}100%{transform:scale(1)}}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:46px 0}
+.hero .tilt{transform:perspective(1000px) rotateY(0) rotateX(0);transition:transform .2s ease}
+.hero .tilt:hover{transform:perspective(1000px) rotateY(6deg) rotateX(-4deg) translateY(-4px)}
+.section{padding:46px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid #eee;border-radius:14px;padding:18px;box-shadow:0 8px 24px rgba(0,0,0,.06);background:#fff}
+.footer{background:#EC7C09;color:#fff;margin-top:40px}
+.footer .cols{display:grid;grid-template-columns:2fr 1.2fr 1.4fr;gap:22px;padding:28px 0}
+.footer a{color:#fff;opacity:.95}
+.footer input[type="email"]{width:100%;padding:12px;border-radius:10px;border:1px solid #ffd9b5;margin:8px 0 10px}
+.footer button{padding:10px 14px;border-radius:12px;border:none;background:#fff;color:#b65a00;font-weight:800}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.3);padding:14px 0;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:20}
+.float a{padding:14px 18px;border-radius:999px;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.12);font-weight:800}
+.float .wh{background:var(--whats)}
+.float .ca{background:var(--call)}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#fff7ef;color:#b65a00;border:1px solid #ffd9b5}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .footer .cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">Mr Engenharia e Soluções</a>
+    <nav class="menu">
+      <a href="index.html" class="">Início</a>
+        <a href="empresa.html" class="active">Empresa</a>
+        <a href="servicos.html" class="">Serviços</a>
+        <a href="blog.html" class="">Blog</a>
+        <a href="contato.html" class="">Contato</a>
+      <a class="btn btn-whats" href="https://api.whatsapp.com/send/?phone=5584997010017&text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Mr%20Engenharia%20e%20Solu%C3%A7%C3%B5es%20e%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis%21&type=phone_number&app_absent=0" target="_blank">💬 Orçamento Grátis</a>
+      <a class="btn btn-call" href="tel:+5584997010017">📞 Ligue Agora</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="section container">
+  <h2>Quem Somos</h2>
+  <p>Somos especialistas em soluções de energia solar, unindo engenharia, qualidade e atendimento humano. Atuamos com transparência, prazos e resultados medíveis.</p>
+</section>
+
+<section class="section container">
+  <h2>Projetos</h2>
+  <div class="grid-3">
+    <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" style="max-width:100%;height:auto;">
+<rect width="100%" height="100%" rx="18" ry="18" fill="#fff7ef" stroke="#ffd9b5"/>
+<text x="50%" y="50%" font-size="24" text-anchor="middle" dominant-baseline="middle" fill="#b65a00">Comercial — Micro e mini geração</text>
+</svg></div>
+    <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" style="max-width:100%;height:auto;">
+<rect width="100%" height="100%" rx="18" ry="18" fill="#fff7ef" stroke="#ffd9b5"/>
+<text x="50%" y="50%" font-size="24" text-anchor="middle" dominant-baseline="middle" fill="#b65a00">Industrial — Automação e monitoramento</text>
+</svg></div>
+    <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" style="max-width:100%;height:auto;">
+<rect width="100%" height="100%" rx="18" ry="18" fill="#fff7ef" stroke="#ffd9b5"/>
+<text x="50%" y="50%" font-size="24" text-anchor="middle" dominant-baseline="middle" fill="#b65a00">Residencial — Economia e valorização</text>
+</svg></div>
+  </div>
+</section>
+
+<section class="section container">
+  <h2>Experiências</h2>
+  <div class="grid-3">
+    <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" style="max-width:100%;height:auto;">
+<rect width="100%" height="100%" fill="#fff"/>
+<circle cx="120" cy="90" r="46" fill="#EC7C09" opacity="0.9"/>
+<rect x="60" y="150" width="120" height="46" rx="12" fill="#ffdbb8"/>
+<text x="50%" y="225" font-size="16" text-anchor="middle" fill="#b65a00">Carlos Almeida</text>
+</svg><p>“A equipe foi impecável na instalação. Rápidos e profissionais!”</p></div>
+    <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" style="max-width:100%;height:auto;">
+<rect width="100%" height="100%" fill="#fff"/>
+<circle cx="120" cy="90" r="46" fill="#EC7C09" opacity="0.9"/>
+<rect x="60" y="150" width="120" height="46" rx="12" fill="#ffdbb8"/>
+<text x="50%" y="225" font-size="16" text-anchor="middle" fill="#b65a00">Fernanda Lopes</text>
+</svg><p>“Economizei mais de 80% na conta de luz. Recomendo de olhos fechados.”</p></div>
+    <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" style="max-width:100%;height:auto;">
+<rect width="100%" height="100%" fill="#fff"/>
+<circle cx="120" cy="90" r="46" fill="#EC7C09" opacity="0.9"/>
+<rect x="60" y="150" width="120" height="46" rx="12" fill="#ffdbb8"/>
+<text x="50%" y="225" font-size="16" text-anchor="middle" fill="#b65a00">Rafael Menezes</text>
+</svg><p>“A atenção no pós-venda fez toda a diferença. Confiança total!”</p></div>
+  </div>
+</section>
+
+<section class="section container">
+  <h2>FAQ</h2>
+  <div class="card">
+    <p><strong>Como é feito o orçamento?</strong><br>Coletamos dados de consumo e elaboramos um estudo técnico com payback estimado.</p>
+    <p><strong>Vocês fazem manutenção?</strong><br>Sim, oferecemos planos de limpeza, inspeção e monitoramento.</p>
+    <p><strong>Qual a garantia?</strong><br>Equipamentos com garantia de fábrica e assistência técnica.</p>
+  </div>
+</section>
+</main>
+
+<section class="footer">
+  <div class="container cols">
+    <div>
+      <h3>Serviços</h3>
+      <p><a href="servicos.html#tec">Tecnologia Solar</a><br>
+      <a href="servicos.html#solucoes">Soluções de Energia Solar</a><br>
+      <a href="servicos.html#eficiencia">Alta Eficiência</a><br>
+      <a href="servicos.html#armazenamento">Armazenamento</a><br>
+      <a href="servicos.html#limpeza">Limpeza e Manutenção</a></p>
+    </div>
+    <div>
+      <h3>Links Rápidos</h3>
+      <p><a href="index.html">Início</a><br>
+      <a href="empresa.html">Empresa</a><br>
+      <a href="servicos.html">Serviços</a><br>
+      <a href="blog.html">Blog</a><br>
+      <a href="contato.html">Contato</a></p>
+    </div>
+    <div>
+      <h3>Assine nossas novidades</h3>
+      <form id="subscribe-form">
+        <input type="email" placeholder="Seu e-mail" required>
+        <button type="submit">Assinar</button>
+      </form>
+      <small>Receba ofertas e novidades da Mr Engenharia e Soluções no seu e-mail.</small>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <small>© 2025 Mr Engenharia e Soluções — Todos os direitos reservados.</small>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn-whats" href="https://api.whatsapp.com/send/?phone=5584997010017&text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Mr%20Engenharia%20e%20Solu%C3%A7%C3%B5es%20e%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis%21&type=phone_number&app_absent=0" target="_blank">💬 Orçamento Grátis</a>
+      <a class="btn btn-call" href="tel:+5584997010017">📞 Ligue Agora</a>
+    </div>
+  </div>
+</section>
+<div class="float">
+  <a class="wh" href="https://api.whatsapp.com/send/?phone=5584997010017&text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Mr%20Engenharia%20e%20Solu%C3%A7%C3%B5es%20e%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis%21&type=phone_number&app_absent=0" target="_blank">💬 Orçamento Grátis</a>
+  <a class="ca" href="tel:+5584997010017">📞 Ligue Agora</a>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var f=document.getElementById('subscribe-form');
+  if(f){f.addEventListener('submit', function(e){e.preventDefault(); var em=f.querySelector('input[type="email"]').value; if(!em||!em.includes('@')){alert('Digite um e-mail válido.'); return;} alert('Inscrição realizada com sucesso!'); f.reset();});}
+});
+</script>
+
+</body>
+</html>
